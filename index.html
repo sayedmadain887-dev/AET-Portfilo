@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AETHER — Digital Product Studio</title>
+  <meta name="description" content="AETHER is a premium international software and digital product studio. We design and engineer websites, SaaS platforms, e-commerce, and custom software that move businesses forward." />
+  <meta property="og:title" content="AETHER — Digital Product Studio" />
+  <meta property="og:description" content="We build digital products that move businesses." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Settings Overlay + Panel -->
+  <div class="settings-overlay"></div>
+  <div class="settings-panel">
+    <h3>SETTINGS</h3>
+    <div class="label">Appearance</div>
+    <div class="theme-options">
+      <button class="theme-option" data-theme="system"><span class="dot"></span> System</button>
+      <button class="theme-option" data-theme="light"><span class="dot"></span> Light</button>
+      <button class="theme-option" data-theme="dark"><span class="dot"></span> Dark</button>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container">
+      <a href="index.html" class="logo">AETHER<span>.</span></a>
+      <nav class="nav-links">
+        <a href="work.html">Work</a>
+        <a href="services.html">Services</a>
+        <a href="about.html">About</a>
+        <a href="process.html">Process</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="contact.html" class="btn btn-primary btn-magnetic">Let's Talk</a>
+        <button class="btn-settings" aria-label="Settings">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 15a3 3 0 100-6 3 3 0 000 6z"/><path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 01-2.83 2.83l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 01-4 0v-.09A1.65 1.65 0 009 19.4a1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 01-2.83-2.83l.06-.06A1.65 1.65 0 004.68 15a1.65 1.65 0 00-1.51-1H3a2 2 0 010-4h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 012.83-2.83l.06.06A1.65 1.65 0 009 4.68a1.65 1.65 0 001-1.51V3a2 2 0 014 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 012.83 2.83l-.06.06A1.65 1.65 0 0019.4 9a1.65 1.65 0 001.51 1H21a2 2 0 010 4h-.09a1.65 1.65 0 00-1.51 1z"/></svg>
+        </button>
+        <button class="menu-toggle" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-bg">
+        <img src="https://images.unsplash.com/photo-1558591710-4b4a1ae0f04d?w=1600&q=80" alt="Abstract digital architecture" loading="eager" />
+      </div>
+      <div class="hero-overlay"></div>
+      <div class="container">
+        <div class="hero-content">
+          <p class="hero-label mono">DIGITAL PRODUCT STUDIO</p>
+          <h1>
+            <span class="line">We build</span>
+            <span class="line">digital products</span>
+            <span class="line accent">that move</span>
+            <span class="line">businesses.</span>
+          </h1>
+          <p class="hero-text">From concept to production — websites, SaaS platforms, e-commerce systems and custom software engineered for performance and clarity.</p>
+          <div class="hero-ctas">
+            <a href="contact.html" class="btn btn-accent btn-magnetic">Start a Project</a>
+            <a href="work.html" class="btn btn-outline">View Our Work</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-visual-frame">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=900&q=80" alt="Dashboard interface" />
+          </div>
+          <div class="hero-floating one mono">WEB · SAAS · SYSTEMS</div>
+          <div class="hero-floating two mono">ENGINEERED FOR SCALE</div>
+        </div>
+      </div>
+      <div class="scroll-indicator">
+        <span>SCROLL</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- INTRO STATEMENT -->
+    <section class="intro-section section">
+      <div class="container">
+        <p class="intro-statement">
+          <span class="word">We</span>
+          <span class="word">turn</span>
+          <span class="word">complex</span>
+          <span class="word">ideas</span>
+          <span class="word">into</span>
+          <span class="word">digital</span>
+          <span class="word">products</span>
+          <span class="word">people</span>
+          <span class="word">actually</span>
+          <span class="word">use.</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section" id="services">
+      <div class="container">
+        <p class="section-label mono reveal">01 / SERVICES</p>
+        <h2 class="section-title reveal">Capabilities that cover the full product lifecycle.</h2>
+        <div class="services-list">
+          <div class="service-item reveal">
+            <span class="service-num">01</span>
+            <h3 class="service-title">Web Development</h3>
+            <div class="service-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg></div>
+          </div>
+          <div class="service-item reveal">
+            <span class="service-num">02</span>
+            <h3 class="service-title">Web Applications</h3>
+            <div class="service-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg></div>
+          </div>
+          <div class="service-item reveal">
+            <span class="service-num">03</span>
+            <h3 class="service-title">SaaS Platforms</h3>
+            <div class="service-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg></div>
+          </div>
+          <div class="service-item reveal">
+            <span class="service-num">04</span>
+            <h3 class="service-title">E-Commerce</h3>
+            <div class="service-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg></div>
+          </div>
+          <div class="service-item reveal">
+            <span class="service-num">05</span>
+            <h3 class="service-title">UI / UX Design</h3>
+            <div class="service-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg></div>
+          </div>
+          <div class="service-item reveal">
+            <span class="service-num">06</span>
+            <h3 class="service-title">Backend & APIs</h3>
+            <div class="service-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg></div>
+          </div>
+          <div class="service-item reveal">
+            <span class="service-num">07</span>
+            <h3 class="service-title">Admin Dashboards</h3>
+            <div class="service-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg></div>
+          </div>
+          <div class="service-item reveal">
+            <span class="service-num">08</span>
+            <h3 class="service-title">Custom Software</h3>
+            <div class="service-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg></div>
+          </div>
+          <div class="service-item reveal">
+            <span class="service-num">09</span>
+            <h3 class="service-title">Cloud & Deployment</h3>
+            <div class="service-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg></div>
+          </div>
+          <div class="service-item reveal">
+            <span class="service-num">10</span>
+            <h3 class="service-title">Maintenance & Support</h3>
+            <div class="service-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INFINITE MARQUEE -->
+    <div class="marquee-section">
+      <div class="marquee">
+        <div class="marquee-content">
+          <span class="marquee-item">WEB DEVELOPMENT</span>
+          <span class="marquee-item">DIGITAL PRODUCTS</span>
+          <span class="marquee-item">UI / UX</span>
+          <span class="marquee-item">SAAS</span>
+          <span class="marquee-item">E-COMMERCE</span>
+          <span class="marquee-item">SOFTWARE</span>
+          <span class="marquee-item">CLOUD</span>
+          <span class="marquee-item">API DEVELOPMENT</span>
+        </div>
+        <div class="marquee-content" aria-hidden="true">
+          <span class="marquee-item">WEB DEVELOPMENT</span>
+          <span class="marquee-item">DIGITAL PRODUCTS</span>
+          <span class="marquee-item">UI / UX</span>
+          <span class="marquee-item">SAAS</span>
+          <span class="marquee-item">E-COMMERCE</span>
+          <span class="marquee-item">SOFTWARE</span>
+          <span class="marquee-item">CLOUD</span>
+          <span class="marquee-item">API DEVELOPMENT</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- PROJECT IMAGE LOOP -->
+    <section class="project-loop">
+      <div class="project-loop-track">
+        <!-- duplicated for seamless loop -->
+        <a href="https://chemistry-teacher-platform-7zup.vercel.app/" target="_blank" rel="noopener" class="project-loop-item">
+          <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=600&q=80" alt="Chemistry Education Platform" />
+          <div class="overlay"><span class="name">Chemistry Teacher Platform</span><span class="cat">EDUCATION / LMS</span></div>
+        </a>
+        <a href="https://role-eter-platfrom.vercel.app/" target="_blank" rel="noopener" class="project-loop-item">
+          <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&q=80" alt="Real Estate Platform" />
+          <div class="overlay"><span class="name">Real Estate Platform</span><span class="cat">REAL ESTATE</span></div>
+        </a>
+        <a href="https://lms-gs.vercel.app/" target="_blank" rel="noopener" class="project-loop-item">
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=600&q=80" alt="Programming Academy" />
+          <div class="overlay"><span class="name">Programming Academy</span><span class="cat">EDUCATION / CODE</span></div>
+        </a>
+        <a href="https://darrelwilsondemo.com/" target="_blank" rel="noopener" class="project-loop-item">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600&q=80" alt="Restaurant" />
+          <div class="overlay"><span class="name">Restaurant Experience</span><span class="cat">HOSPITALITY</span></div>
+        </a>
+        <a href="https://grocery-delivery-gs.vercel.app/" target="_blank" rel="noopener" class="project-loop-item">
+          <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?w=600&q=80" alt="Grocery Delivery" />
+          <div class="overlay"><span class="name">Grocery Delivery</span><span class="cat">MARKET / DELIVERY</span></div>
+        </a>
+        <a href="https://doctor-frontend-141j.onrender.com/" target="_blank" rel="noopener" class="project-loop-item">
+          <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=600&q=80" alt="Doctor Platform" />
+          <div class="overlay"><span class="name">Doctor Platform</span><span class="cat">HEALTHCARE</span></div>
+        </a>
+        <a href="https://mahmoudreda11.github.io/Reda-store/#" target="_blank" rel="noopener" class="project-loop-item">
+          <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=600&q=80" alt="E-Commerce Store" />
+          <div class="overlay"><span class="name">E-Commerce Store</span><span class="cat">E-COMMERCE</span></div>
+        </a>
+        <a href="https://medi-core-zeta.vercel.app/" target="_blank" rel="noopener" class="project-loop-item">
+          <img src="https://images.unsplash.com/photo-1587854692152-cbe660dbde88?w=600&q=80" alt="Pharmacy System" />
+          <div class="overlay"><span class="name">Pharmacy Management</span><span class="cat">HEALTHCARE / SYSTEM</span></div>
+        </a>
+        <a href="https://nexus-gym-vl81.vercel.app/" target="_blank" rel="noopener" class="project-loop-item">
+          <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=600&q=80" alt="Gym Platform" />
+          <div class="overlay"><span class="name">Nexus Gym</span><span class="cat">FITNESS</span></div>
+        </a>
+        <!-- duplicate set -->
+        <a href="https://chemistry-teacher-platform-7zup.vercel.app/" target="_blank" rel="noopener" class="project-loop-item" aria-hidden="true">
+          <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=600&q=80" alt="" />
+          <div class="overlay"><span class="name">Chemistry Teacher Platform</span><span class="cat">EDUCATION / LMS</span></div>
+        </a>
+        <a href="https://role-eter-platfrom.vercel.app/" target="_blank" rel="noopener" class="project-loop-item" aria-hidden="true">
+          <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&q=80" alt="" />
+          <div class="overlay"><span class="name">Real Estate Platform</span><span class="cat">REAL ESTATE</span></div>
+        </a>
+        <a href="https://lms-gs.vercel.app/" target="_blank" rel="noopener" class="project-loop-item" aria-hidden="true">
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=600&q=80" alt="" />
+          <div class="overlay"><span class="name">Programming Academy</span><span class="cat">EDUCATION / CODE</span></div>
+        </a>
+        <a href="https://darrelwilsondemo.com/" target="_blank" rel="noopener" class="project-loop-item" aria-hidden="true">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600&q=80" alt="" />
+          <div class="overlay"><span class="name">Restaurant Experience</span><span class="cat">HOSPITALITY</span></div>
+        </a>
+        <a href="https://grocery-delivery-gs.vercel.app/" target="_blank" rel="noopener" class="project-loop-item" aria-hidden="true">
+          <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?w=600&q=80" alt="" />
+          <div class="overlay"><span class="name">Grocery Delivery</span><span class="cat">MARKET / DELIVERY</span></div>
+        </a>
+        <a href="https://doctor-frontend-141j.onrender.com/" target="_blank" rel="noopener" class="project-loop-item" aria-hidden="true">
+          <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=600&q=80" alt="" />
+          <div class="overlay"><span class="name">Doctor Platform</span><span class="cat">HEALTHCARE</span></div>
+        </a>
+        <a href="https://mahmoudreda11.github.io/Reda-store/#" target="_blank" rel="noopener" class="project-loop-item" aria-hidden="true">
+          <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=600&q=80" alt="" />
+          <div class="overlay"><span class="name">E-Commerce Store</span><span class="cat">E-COMMERCE</span></div>
+        </a>
+        <a href="https://medi-core-zeta.vercel.app/" target="_blank" rel="noopener" class="project-loop-item" aria-hidden="true">
+          <img src="https://images.unsplash.com/photo-1587854692152-cbe660dbde88?w=600&q=80" alt="" />
+          <div class="overlay"><span class="name">Pharmacy Management</span><span class="cat">HEALTHCARE / SYSTEM</span></div>
+        </a>
+        <a href="https://nexus-gym-vl81.vercel.app/" target="_blank" rel="noopener" class="project-loop-item" aria-hidden="true">
+          <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=600&q=80" alt="" />
+          <div class="overlay"><span class="name">Nexus Gym</span><span class="cat">FITNESS</span></div>
+        </a>
+      </div>
+    </section>
+
+    <!-- FEATURED PROJECTS -->
+    <section class="section" id="work">
+      <div class="container">
+        <p class="section-label mono reveal">02 / SELECTED WORK</p>
+        <h2 class="section-title reveal">Projects across industries — education, healthcare, commerce, and more.</h2>
+        
+        <div class="project-filters reveal">
+          <button class="filter-btn active" data-filter="all">ALL</button>
+          <button class="filter-btn" data-filter="education">EDUCATION</button>
+          <button class="filter-btn" data-filter="healthcare">HEALTHCARE</button>
+          <button class="filter-btn" data-filter="ecommerce">E-COMMERCE</button>
+          <button class="filter-btn" data-filter="realestate">REAL ESTATE</button>
+          <button class="filter-btn" data-filter="fitness">FITNESS</button>
+          <button class="filter-btn" data-filter="business">BUSINESS</button>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 01 -->
+          <article class="project-card layout-left reveal" data-category="education">
+            <div class="project-image-wrap">
+              <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=1000&q=80" alt="Chemistry Teacher Platform" loading="lazy" />
+            </div>
+            <div class="project-info">
+              <p class="project-num mono">PROJECT_001</p>
+              <h3 class="project-name">Chemistry Teacher Platform</h3>
+              <p class="project-category">Education · LMS · Online Learning</p>
+              <p class="project-desc">A complete learning management system built for a chemistry educator — course delivery, progress tracking, and interactive content tailored for science education.</p>
+              <div class="project-tech">
+                <span class="tech-tag">React</span>
+                <span class="tech-tag">Next.js</span>
+                <span class="tech-tag">Node.js</span>
+                <span class="tech-tag">MongoDB</span>
+              </div>
+              <a href="https://chemistry-teacher-platform-7zup.vercel.app/" target="_blank" rel="noopener" class="project-link">
+                View Project
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 02 -->
+          <article class="project-card layout-right reveal" data-category="realestate business">
+            <div class="project-image-wrap">
+              <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1000&q=80" alt="Real Estate Platform" loading="lazy" />
+            </div>
+            <div class="project-info">
+              <p class="project-num mono">PROJECT_002</p>
+              <h3 class="project-name">Real Estate Platform</h3>
+              <p class="project-category">Real Estate · Corporate Website</p>
+              <p class="project-desc">A refined corporate presence for property development — property listings, modern architecture storytelling, and clear conversion paths for prospective clients.</p>
+              <div class="project-tech">
+                <span class="tech-tag">HTML</span>
+                <span class="tech-tag">CSS</span>
+                <span class="tech-tag">JavaScript</span>
+                <span class="tech-tag">Responsive</span>
+              </div>
+              <a href="https://role-eter-platfrom.vercel.app/" target="_blank" rel="noopener" class="project-link">
+                View Project
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 03 -->
+          <article class="project-card layout-left reveal" data-category="education">
+            <div class="project-image-wrap">
+              <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=1000&q=80" alt="Programming Academy" loading="lazy" />
+            </div>
+            <div class="project-info">
+              <p class="project-num mono">PROJECT_003</p>
+              <h3 class="project-name">Programming Academy</h3>
+              <p class="project-category">Education · Programming · LMS</p>
+              <p class="project-desc">An online academy for developers — structured courses, coding challenges, and progress systems designed for modern software education.</p>
+              <div class="project-tech">
+                <span class="tech-tag">React</span>
+                <span class="tech-tag">Node.js</span>
+                <span class="tech-tag">Express</span>
+                <span class="tech-tag">MongoDB</span>
+              </div>
+              <a href="https://lms-gs.vercel.app/" target="_blank" rel="noopener" class="project-link">
+                View Project
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 04 -->
+          <article class="project-card layout-right reveal" data-category="business">
+            <div class="project-image-wrap">
+              <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1000&q=80" alt="Restaurant Website" loading="lazy" />
+            </div>
+            <div class="project-info">
+              <p class="project-num mono">PROJECT_004</p>
+              <h3 class="project-name">Restaurant Experience</h3>
+              <p class="project-category">Restaurant · Hospitality</p>
+              <p class="project-desc">A premium digital presence for a restaurant brand — menu storytelling, reservation focus, and atmospheric visuals that match the dining experience.</p>
+              <div class="project-tech">
+                <span class="tech-tag">HTML</span>
+                <span class="tech-tag">CSS</span>
+                <span class="tech-tag">JavaScript</span>
+              </div>
+              <a href="https://darrelwilsondemo.com/" target="_blank" rel="noopener" class="project-link">
+                View Project
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 05 -->
+          <article class="project-card layout-left reveal" data-category="ecommerce business">
+            <div class="project-image-wrap">
+              <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?w=1000&q=80" alt="Grocery Delivery" loading="lazy" />
+            </div>
+            <div class="project-info">
+              <p class="project-num mono">PROJECT_005</p>
+              <h3 class="project-name">Grocery Delivery Platform</h3>
+              <p class="project-category">Grocery · Market · Delivery</p>
+              <p class="project-desc">An online grocery experience focused on freshness and speed — product browsing, cart flow, and delivery coordination for everyday shopping.</p>
+              <div class="project-tech">
+                <span class="tech-tag">React</span>
+                <span class="tech-tag">Node.js</span>
+                <span class="tech-tag">API</span>
+              </div>
+              <a href="https://grocery-delivery-gs.vercel.app/" target="_blank" rel="noopener" class="project-link">
+                View Project
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 06 -->
+          <article class="project-card layout-right reveal" data-category="healthcare">
+            <div class="project-image-wrap">
+              <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=1000&q=80" alt="Doctor Platform" loading="lazy" />
+            </div>
+            <div class="project-info">
+              <p class="project-num mono">PROJECT_006</p>
+              <h3 class="project-name">Doctor Platform</h3>
+              <p class="project-category">Healthcare · Medical</p>
+              <p class="project-desc">A modern clinic-facing interface for patient care — appointments, profiles, and clear medical information architecture.</p>
+              <div class="project-tech">
+                <span class="tech-tag">React</span>
+                <span class="tech-tag">Frontend</span>
+                <span class="tech-tag">Responsive</span>
+              </div>
+              <a href="https://doctor-frontend-141j.onrender.com/" target="_blank" rel="noopener" class="project-link">
+                View Project
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 07 -->
+          <article class="project-card layout-left reveal" data-category="ecommerce">
+            <div class="project-image-wrap">
+              <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1000&q=80" alt="E-Commerce Store" loading="lazy" />
+            </div>
+            <div class="project-info">
+              <p class="project-num mono">PROJECT_007</p>
+              <h3 class="project-name">E-Commerce Store</h3>
+              <p class="project-category">E-Commerce · Retail</p>
+              <p class="project-desc">A product-focused online store with clean catalog, cart, and checkout flows designed for conversion and mobile-first shopping.</p>
+              <div class="project-tech">
+                <span class="tech-tag">HTML</span>
+                <span class="tech-tag">CSS</span>
+                <span class="tech-tag">JavaScript</span>
+              </div>
+              <a href="https://mahmoudreda11.github.io/Reda-store/#" target="_blank" rel="noopener" class="project-link">
+                View Project
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 08 -->
+          <article class="project-card layout-right reveal" data-category="healthcare business">
+            <div class="project-image-wrap">
+              <img src="https://images.unsplash.com/photo-1587854692152-cbe660dbde88?w=1000&q=80" alt="Pharmacy Management" loading="lazy" />
+            </div>
+            <div class="project-info">
+              <p class="project-num mono">PROJECT_008</p>
+              <h3 class="project-name">Pharmacy Management System</h3>
+              <p class="project-category">Healthcare · Pharmacy · Management</p>
+              <p class="project-desc">An inventory and operations system for pharmacies — stock control, medicine management, and internal workflows still evolving in active development.</p>
+              <div class="project-tech">
+                <span class="tech-tag">React</span>
+                <span class="tech-tag">Node.js</span>
+                <span class="tech-tag">Dashboard</span>
+              </div>
+              <a href="https://medi-core-zeta.vercel.app/" target="_blank" rel="noopener" class="project-link">
+                View Project
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 09 -->
+          <article class="project-card layout-left reveal" data-category="fitness">
+            <div class="project-image-wrap">
+              <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1000&q=80" alt="Nexus Gym" loading="lazy" />
+            </div>
+            <div class="project-info">
+              <p class="project-num mono">PROJECT_009</p>
+              <h3 class="project-name">Nexus Gym</h3>
+              <p class="project-category">Fitness · Gym · Sports</p>
+              <p class="project-desc">A performance-oriented gym platform — membership, training programs, and a digital presence built around strength and community.</p>
+              <div class="project-tech">
+                <span class="tech-tag">React</span>
+                <span class="tech-tag">Frontend</span>
+                <span class="tech-tag">Responsive</span>
+              </div>
+              <a href="https://nexus-gym-vl81.vercel.app/" target="_blank" rel="noopener" class="project-link">
+                View Project
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- TECH MARQUEE -->
+    <div class="marquee-section tech-marquee">
+      <div class="marquee marquee-reverse">
+        <div class="marquee-content">
+          <span class="marquee-item">HTML</span>
+          <span class="marquee-item">CSS</span>
+          <span class="marquee-item">JavaScript</span>
+          <span class="marquee-item">React</span>
+          <span class="marquee-item">Next.js</span>
+          <span class="marquee-item">Node.js</span>
+          <span class="marquee-item">Express</span>
+          <span class="marquee-item">MongoDB</span>
+          <span class="marquee-item">Git</span>
+          <span class="marquee-item">GitHub</span>
+          <span class="marquee-item">JWT</span>
+          <span class="marquee-item">REST APIs</span>
+          <span class="marquee-item">Cloudinary</span>
+        </div>
+        <div class="marquee-content" aria-hidden="true">
+          <span class="marquee-item">HTML</span>
+          <span class="marquee-item">CSS</span>
+          <span class="marquee-item">JavaScript</span>
+          <span class="marquee-item">React</span>
+          <span class="marquee-item">Next.js</span>
+          <span class="marquee-item">Node.js</span>
+          <span class="marquee-item">Express</span>
+          <span class="marquee-item">MongoDB</span>
+          <span class="marquee-item">Git</span>
+          <span class="marquee-item">GitHub</span>
+          <span class="marquee-item">JWT</span>
+          <span class="marquee-item">REST APIs</span>
+          <span class="marquee-item">Cloudinary</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- DIGITAL INFRASTRUCTURE -->
+    <section class="infra-section section">
+      <div class="infra-grid">
+        <div class="infra-node"></div><div class="infra-node"></div><div class="infra-node"></div><div class="infra-node"></div>
+        <div class="infra-node"></div><div class="infra-node"></div><div class="infra-node"></div><div class="infra-node"></div>
+        <div class="infra-node"></div><div class="infra-node"></div><div class="infra-node"></div><div class="infra-node"></div>
+        <div class="infra-node"></div><div class="infra-node"></div><div class="infra-node"></div><div class="infra-node"></div>
+        <div class="infra-node"></div><div class="infra-node"></div><div class="infra-node"></div><div class="infra-node"></div>
+        <div class="infra-node"></div><div class="infra-node"></div><div class="infra-node"></div><div class="infra-node"></div>
+        <div class="infra-node"></div><div class="infra-node"></div><div class="infra-node"></div><div class="infra-node"></div>
+        <div class="infra-node"></div><div class="infra-node"></div><div class="infra-node"></div><div class="infra-node"></div>
+        <div class="infra-node"></div><div class="infra-node"></div><div class="infra-node"></div><div class="infra-node"></div>
+        <div class="infra-node"></div><div class="infra-node"></div><div class="infra-node"></div><div class="infra-node"></div>
+      </div>
+      <div class="container infra-content">
+        <p class="section-label mono reveal">INFRASTRUCTURE</p>
+        <h2 class="section-title reveal" style="margin-inline:auto">Systems that scale.<br>Architecture that lasts.</h2>
+        <p class="section-desc reveal" style="margin-inline:auto">We design for reliability, security, and growth — from first deploy to long-term maintenance.</p>
+      </div>
+    </section>
+
+    <!-- ABOUT SNAPSHOT -->
+    <section class="section">
+      <div class="container">
+        <div class="about-grid">
+          <div class="reveal-left">
+            <p class="section-label mono">03 / STUDIO</p>
+            <h2 class="section-title">We design.<br>We engineer.<br>We ship.</h2>
+            <p class="section-desc">AETHER is a digital product studio focused on clarity, performance, and craft. We partner with teams that need software that works in the real world — not just in demos.</p>
+            <div class="about-stats">
+              <div class="stat-item">
+                <div class="stat-num">XX+</div>
+                <div class="stat-label mono">PROJECTS</div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-num">XX</div>
+                <div class="stat-label mono">CLIENTS</div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-num">XX+</div>
+                <div class="stat-label mono">TECHNOLOGIES</div>
+              </div>
+            </div>
+          </div>
+          <div class="reveal-scale">
+            <div class="why-list">
+              <div class="why-item">
+                <h4>Strategy First</h4>
+                <p>Every product starts with clear goals and user needs before a single line of code.</p>
+              </div>
+              <div class="why-item">
+                <h4>Scalable Architecture</h4>
+                <p>Built to grow with your business without costly rewrites later.</p>
+              </div>
+              <div class="why-item">
+                <h4>Modern UI/UX</h4>
+                <p>Interfaces that feel intentional, accessible, and fast.</p>
+              </div>
+              <div class="why-item">
+                <h4>Long-term Support</h4>
+                <p>We stay after launch — maintenance, iteration, and reliability.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="cta-section section">
+      <div class="cta-bg"></div>
+      <div class="container cta-content">
+        <h2 class="reveal">Have an idea<br>worth building?</h2>
+        <p class="reveal">Tell us about your product. We’ll help shape it into something real.</p>
+        <div class="cta-buttons reveal">
+          <a href="contact.html" class="btn btn-accent btn-magnetic">Start a Project</a>
+          <a href="work.html" class="btn btn-outline">View Our Work</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">AETHER<span>.</span></a>
+          <p>A premium digital product studio. We design and engineer software that businesses rely on.</p>
+        </div>
+        <div>
+          <h4>NAVIGATE</h4>
+          <div class="footer-links">
+            <a href="work.html">Work</a>
+            <a href="services.html">Services</a>
+            <a href="about.html">About</a>
+            <a href="process.html">Process</a>
+            <a href="contact.html">Contact</a>
+          </div>
+        </div>
+        <div>
+          <h4>SERVICES</h4>
+          <div class="footer-links">
+            <a href="services.html">Web Development</a>
+            <a href="services.html">SaaS Platforms</a>
+            <a href="services.html">E-Commerce</a>
+            <a href="services.html">Custom Software</a>
+          </div>
+        </div>
+        <div>
+          <h4>CONNECT</h4>
+          <div class="footer-links">
+            <a href="mailto:hello@aether.studio">hello@aether.studio</a>
+            <a href="#">Remote · Global</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 AETHER. All rights reserved.</span>
+        <div class="social-links">
+          <a href="#" aria-label="Twitter / X">𝕏</a>
+          <a href="#" aria-label="LinkedIn">in</a>
+          <a href="#" aria-label="GitHub">GH</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
